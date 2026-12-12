@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus legumes</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #333333;
+      display: flex;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+    }
+
+    main { width: 100%; max-width: 420px; }
+
+    h1 {
+      color: #d32f2f;
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 1.75rem;
+    }
+
+    ol {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.85rem 1.1rem;
+      border: 1px solid #eeeeee;
+      border-radius: 12px;
+      font-size: 1.15rem;
+    }
+
+    .numero {
+      flex-shrink: 0;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #d32f2f;
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    .emoji { font-size: 1.5rem; margin-left: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Meus legumes</h1>
+    <ol>
+      <li><span class="numero">1</span>Abóbora<span class="emoji">🎃</span></li>
+      <li><span class="numero">2</span>Berinjela<span class="emoji">🍆</span></li>
+      <li><span class="numero">3</span>Cenoura<span class="emoji">🥕</span></li>
+      <li><span class="numero">4</span>Pepino<span class="emoji">🥒</span></li>
+      <li><span class="numero">5</span>Tomate<span class="emoji">🍅</span></li>
+    </ol>
+  </main>
+</body>
+</html>
